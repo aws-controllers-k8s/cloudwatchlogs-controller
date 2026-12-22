@@ -206,12 +206,12 @@ class TestLogGroup:
                 "subscriptionFilters": [
                     {
                         "destinationARN": SUBSCRIPTION_LAMBDA_ARN,
-                        "filterName": "filter1",
+                        "filterName": "filter2",
                         "filterPattern": ""
                     },
                     {
                         "destinationARN": SUBSCRIPTION_LAMBDA_ARN,
-                        "filterName": "filter2",
+                        "filterName": "filter1",
                         "filterPattern": ""
                     }
                 ]
