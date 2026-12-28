@@ -244,6 +244,8 @@ resources:
       SubscriptionFilters:
         custom_field:
           list_of: PutSubscriptionFilterInput
+        compare:
+          is_ignored: true
       RetentionDays:
         from:
           operation: PutRetentionPolicy
